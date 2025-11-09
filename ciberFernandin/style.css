@@ -1,0 +1,69 @@
+/*
+  DOCUMENTAÇÃO:
+  Este é o seu arquivo de estilo. Ele controla todas as cores, fontes, 
+  espaçamentos e o layout da sua página.
+  Cada "seletor" (como 'body', 'h1', '.container') aponta para um 
+  elemento no HTML e aplica as regras dentro das chaves { }.
+*/
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Garante que ocupe a tela toda */
+}
+
+.container {
+    border: 2px solid #ff0000;
+    background-color: #111;
+    padding: 25px;
+    max-width: 700px;
+    width: 100%;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+    text-align: center;
+}
+
+h1 {
+    color: #ff0000; /* Vermelho vivo */
+    font-size: 2.5em; /* Tamanho grande */
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* Caixa amarela de aviso claro */
+.warning-box {
+    background-color: #ffff00;
+    color: #000;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+    border: 2px solid #000;
+    margin: 20px 0;
+    cursor: pointer; /* Adicionamos isso para mostrar que é clicável */
+}
+
+.warning-box p {
+    margin: 0;
+}
+
+.details {
+    color: #ccc; /* Cinza claro para leitura */
+    text-align: left;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.details strong {
+    color: #ff0000; /* Destaques em vermelho */
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 0.9em;
+    color: #777;
+}
